@@ -1,0 +1,20 @@
+*{
+    background-color: #F54927;
+    margin: 0;
+    padding: 0;
+}
+.lion{
+    position: fixed;
+    top: 30px;
+    left: 20px;
+}
+.tiger img{
+    width: 300px;
+    height: 500;
+    padding: 50px;
+    margin: auto;
+
+}
+h1{
+    font-size: large;
+}

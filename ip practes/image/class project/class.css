@@ -1,0 +1,42 @@
+body{
+    background-color: rgb(18, 216, 223);
+}
+.inout{
+    background-color: blue;
+    color: white;
+    text-align: center;
+    margin: 20px;
+    padding: 30px;
+}
+.contener{
+    display: flex;
+    gap: 20px;
+    margin: 20px;
+   
+ text-align: center;
+
+}
+.g{
+    background-color: green;
+    color: white;
+    width:50%;
+    height:500px;
+     justify-items: center;
+   
+}
+.y{
+    background-color: yellow;
+    color:wheat;
+    width:50%;
+    height:500px;
+    text-align: center;
+}
+.r{
+
+ background-color:red;
+    color: wheat;
+    width:50%;
+    height:500px;
+    text-align: center;
+}
+
