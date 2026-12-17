@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Devoloper</title>
+    <!-- Font Awesome Icons -->
+   <link rel="stylesheet" href="/css/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Behulu <span></span>Yihalem</a>
+            <ul class="nav-links">
+                <li><a href="#home">home</a></li>
+                <li><a href="#about">about me</a></li>
+                <li><a href="#courses">courses</a></li>
+                <li><a href="#quiz">quiz</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Welcome</span>
+                <h1>my name is <span class="highlight">Behulu  yihalem</span> </h1>
+                <p>I am a Front-End Development student.</p> 
+          <p></p>I like to build websites using HTML, CSS, and JavaScript.</p>
+            </div>
+            <div class="hero-image">
+                <div class="img-frame">
+                    <img src="/images - Copy/behulu.jpg" alt= "Profile Picture">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>My web development journey</h3>
+                    <p>Welcome to my educational website! I'm called Everybody Else. I am very interested in technology and programming. I learned HTML, CSS, and JavaScript, which are the basics of front-end web development</p>
+                  
+                </div>
+                <div class="skills-box">
+                    <h3>Lessons I've Learned</h3>
+                    <div class="skill-item">
+                        <span>HTML5 (90%)</span>
+                        <div class="progress-bar"><div class="progress html"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>CSS3 (85%)</span>
+                        <div class="progress-bar"><div class="progress css"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>JavaScript (75%)</span>
+                        <div class="progress-bar"><div class="progress js"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <h2 class="section-title">Lessons I've Learned</h2>
+            <div class="courses-grid">
+                <!-- HTML Card -->
+                <div class="card img">
+                    <div class="card">
+                        <img src="/behulu/images/html1.jpg" alt="">
+                        </div>
+                <!-- CSS Card -->
+                <div class="card">
+                    <div class="card img">
+                        <img src="/behulu/images/css.jpg" alt="">
+                        </div>
+                <!-- JS Card -->
+                <div class="card">
+                    <div class="card img">
+                        <img src="/behulu/images/js.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Code Playground -->
+    <section id="playground" class="playground">
+        <div class="container">
+            <h2 class="section-title">Playground</h2>
+            <p class="section-desc">You can write the HTML, CSS, and JS codes in the boxes below and see the result by clicking the "Run Code" button.</p>
+            
+            <div class="editor-grid">
+                <div class="editor-box">
+                    <label><i class="fab fa-html5"></i> HTML</label>
+                    <textarea id="html-code"><h1></h1>
+<p></p>
+<button onclick="changeText()">check code</button></textarea>
+                </div>
+                <div class="editor-box">
+                    <label><i class="fab fa-css3-alt"></i> CSS</label>
+                    <textarea id="css-code">h1 { color: #2b5ce7; }
+      button { 
+        background: #2b5ce7; 
+         color: white; 
+         border: none; 
+         padding: 8px 16px; 
+         border-radius: 5px; 
+      cursor: pointer; 
+}</textarea>
+                </div>
+                <div class="editor-box">
+                    <label><i class="fab fa-js-square"></i> JavaScript</label>
+                    <textarea id="js-code">function changeText() {
+  alert('ኮዱ በትክክል እየሰራ ነው!');
+}</textarea>
+                </div>
+               
+
+</body>
+</html>
+            </div>
+
+ 
+            <div class="output-box">
+                <h3>Output</h3>
+                <iframe id="output"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="quiz">
+        <div class="container">
+            <h2 class="section-title">የእውቀት መመዘኛ ጥያቄዎች</h2>
+            <div class="quiz-card">
+                <div id="quiz-container">
+                    <h3 id="question">ጥያቄ እዚህ ይወጣል...</h3>
+                    <div id="options" class="options-grid"></div>
+                    <button id="next-btn" class="btn primary-btn" style="display:none;">ቀጣይ ጥያቄ</button>
+                </div>
+                <div id="score-container" style="display:none;">
+                    <h3>ፈተናውን አጠናቀሃል!</h3>
+                    <p id="score-text"></p>
+                    <button onclick="restartQuiz()" class="btn secondary-btn">ድጋሚ ጀምር</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">contact</h2>
+                    
+                </div>
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('መልእክትዎ ደርሶናል!');">
+                    <input type="text" placeholder="name" required>
+                    <input type="email" placeholder="email" required>
+                    <textarea placeholder="መልእክትዎ..." rows="4" required></textarea>
+                    <Send type="submit" class="btn primary-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2019 Behulu yihalem. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="/behulu/java/script.js"></script>
+</body>
+</html>
